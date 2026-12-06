@@ -1,6 +1,6 @@
 # k192
 
-[!CAUTION] **FOR THE LOVE OF GOD DO NOT ACTUALLY USE THIS CURVE.**
+⚠️ **FOR THE LOVE OF GOD DO NOT ACTUALLY USE THIS CURVE** ⚠️
 
 This crate exists to reproduce a public discrete-log challenge and check
 people's answers. Keep it far, far away from production keys, signatures, key
