@@ -1,0 +1,15 @@
+[package]
+name = "k192"
+version = "0.1.0"
+edition = "2024"
+license = "Apache-2.0 OR MIT"
+repository = "https://github.com/tarcieri/k192"
+description = "Challenge-only secp192k1 arithmetic. DO NOT USE THIS CURVE to protect anything."
+
+[dependencies]
+elliptic-curve = { version = "0.14.3", default-features = false, features = ["arithmetic", "sec1"] }
+primefield = { version = "0.14", default-features = false }
+primeorder = { version = "0.14", default-features = false }
+
+[dev-dependencies]
+sha2 = { version = "0.11", default-features = false }
